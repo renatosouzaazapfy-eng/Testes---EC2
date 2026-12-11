@@ -1,0 +1,22 @@
+name: node Build.
+
+on: 
+  schedule:
+  - cron: '0 8-17 ** 1-5'
+
+
+#eventos são disparados a partir da clausula on
+#que define os eventos que irão disparar o workflow. No caso, o evento push é acionado quando há um push no repositório.
+
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - name: Use Node.js
+        uses: actions/setup-node@v2
+        with:
+          node-version: '14'
+      - run: npm install
+      - run: npm test
