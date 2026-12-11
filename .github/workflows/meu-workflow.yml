@@ -1,8 +1,9 @@
 name: ola mundo!
 
-on:[push]
-
-
+on:
+  push:
+    branches:
+      - main
 jobs:
   ola_mundo_jobs:
     runs-on: ubuntu-latest
