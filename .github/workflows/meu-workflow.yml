@@ -1,4 +1,4 @@
-name: ola mundo!
+name: Ola Mundo!
 
 on:
   push:
@@ -9,8 +9,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      -name: Checkout
-      uses: actions/checkout@v2
+      - name: Checkout
+        uses: actions/checkout@v2
 
-      -name: Ola Mundo
+      - name: Ola Mundo
         run: echo "Ola Mundo!"
